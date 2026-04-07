@@ -1,0 +1,30 @@
+# Python / backend
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Node / mobile (if React Native etc.)
+node_modules/
+npm-debug.log
+
+# General
+.env
+*.log
+*.tmp
+dist/
+build/
+
+
+uploads/
+node_modules/
+*.log
+*.tmp
+.env
+__pycache__/
+*.pyc
+dist/
+build/
+*.pt
+*.h5
+*.pth
